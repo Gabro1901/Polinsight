@@ -1,0 +1,56 @@
+:root {
+  --color-text: #0e0f11;
+  --color-text-muted: #77808d;
+  --color-accent: #2764FF;
+  --color-border: #e6e8ea;
+  --color-primary: #0e0f11;
+  --color-surface: #ffffff;
+  --color-background: #f4f5f7;
+  --color-on-primary: #ffffff;
+
+  --color-success: #27ae60;
+  --color-danger: #e74c3c;
+  --color-warning: #f1c40f;
+
+  --font-display: "inter", "inter Fallback", sans-serif;
+  --font-heading: "inter", "inter Fallback", sans-serif;
+  --font-body: "inter", "inter Fallback", sans-serif;
+
+  --shadow-card: rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0 0 0 / 0.04) 0px 8px 16px 0px;
+  
+  --radius-sm: 2px;
+  --radius-md: 6px;
+  --radius-lg: 9px;
+  --radius-xl: 15px;
+  --radius-pill: 9999px;
+
+  --motion-fast: 120ms;
+  --motion-base: 150ms;
+  --motion-slow: 300ms;
+  --easing: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-body);
+  background-color: var(--color-background);
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  margin: 0;
+  color: var(--color-text);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
